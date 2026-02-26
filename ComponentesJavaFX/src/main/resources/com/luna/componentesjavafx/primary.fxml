@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.luna.componentesjavafx.BotonPersonalizado?>
+<?import com.luna.componentesjavafx.EtiquetaImagen?>
+<?import com.luna.componentesjavafx.TextoPersonalizado?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="579.0" prefWidth="475.0" style="-fx-background-color: #f4f4f4;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.luna.componentesjavafx.PrimaryController">
+   
+   <children>
+      <VBox layoutX="30.0" layoutY="20.0" prefHeight="542.0" prefWidth="419.0" spacing="15.0" style="-fx-background-color: white; -fx-background-radius: 10; -fx-padding: 20; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);">
+         
+         <children>
+            <Label style="-fx-font-weight: bold; -fx-font-size: 22px; -fx-text-fill: #333333;" text="COMPONENTES PERSONALIZADOS" />
+        
+            <VBox spacing="8.0">
+               <Label style="-fx-font-weight: bold; -fx-font-size: 14px;" text="1. Botón Personalizado" />
+               <Label style="-fx-text-fill: #666666; -fx-font-size: 12px;" text="Pasa el ratón por encima" />
+               <HBox alignment="CENTER_LEFT">
+                  <BotonPersonalizado fx:id="boton1" prefWidth="200.0" text="Botón Personalizado" />
+               </HBox>
+            </VBox>
+   
+            <VBox spacing="8.0">
+               <Label style="-fx-font-weight: bold; -fx-font-size: 14px;" text="2. Texto Personalizado" />
+               <Label style="-fx-text-fill: #666666; -fx-font-size: 12px;" text="Escribe más de 10 caracteres, el texto se vuelve azul" />
+               <TextoPersonalizado fx:id="texto1" prefWidth="400.0" promptText="Escribe aquí..." style="-fx-padding: 8;" />
+            </VBox>
+  
+            <VBox spacing="8.0">
+               <Label style="-fx-font-weight: bold; -fx-font-size: 14px;" text="3. Etiqueta Interactiva" />
+               <Label style="-fx-text-fill: #666666; -fx-font-size: 12px;" text="Click izquierdo (agranda) - Click derecho (achica)" />
+               <EtiquetaImagen fx:id="etiquetaImagen" style="-fx-background-color: #e0e0e0; -fx-background-radius: 5; -fx-padding: 10; -fx-border-color: #cccccc; -fx-border-radius: 5;" text="Haz clic" />
+            </VBox>
+   
+            <VBox nodeOrientation="LEFT_TO_RIGHT" spacing="15.0">
+               <Label style="-fx-font-weight: bold; -fx-font-size: 16px; -fx-text-fill: #2c3e50;" text="4. Generar informe PDF" />
+               
+               <Button fx:id="btnGenerar" onAction="#generarInforme" prefHeight="40.0" prefWidth="200.0" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Generar informe" />
+               
+               <Label fx:id="etiquetaInfo" style="-fx-text-fill: #7f8c8d; -fx-font-style: italic;" text="Esperando acción..." />
+            </VBox>
+            
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
